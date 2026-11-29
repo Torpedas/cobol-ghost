@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cobol-ghost": {
+      "command": "node",
+      "args": ["mcp/cobol-ghost-mcp.mjs"],
+      "disabled": false,
+      "autoApprove": [
+        "parse_cobol_ast",
+        "run_cobol_vm",
+        "transpile_to_ts",
+        "verify_equivalence"
+      ]
+    }
+  }
+}

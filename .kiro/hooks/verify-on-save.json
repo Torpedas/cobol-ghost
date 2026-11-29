@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "verify-cobol-core-on-save",
+      "description": "Automatically type-check and run fast-check property-based tests whenever core COBOL engine files are saved",
+      "trigger": "PostFileSave",
+      "matcher": "src/core/.*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "npm run test:types && npm run test:pbt"
+      }
+    }
+  ]
+}

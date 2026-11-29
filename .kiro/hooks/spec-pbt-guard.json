@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "spec-pbt-sync-guard",
+      "description": "Prompt agent to update property-based tests in src/core/cobol.pbt.test.ts after spec changes",
+      "trigger": "PostFileSave",
+      "matcher": "\\.kiro/specs/.*\\.md$",
+      "action": {
+        "type": "agent",
+        "prompt": "Spec file {{filePath}} changed. Verify that every EARS requirement has a matching fast-check invariant in src/core/cobol.pbt.test.ts and run npm run test:pbt."
+      }
+    }
+  ]
+}

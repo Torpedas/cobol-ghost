@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-test/
+docs/*.mp4
+.DS_Store
+Thumbs.db
+# NOTE: .kiro/ is intentionally tracked and NEVER ignored per Kiroween 2026 rules!
